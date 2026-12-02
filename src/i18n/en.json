@@ -1,212 +1,211 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Carnisseria · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The shop",
-  "s2": "What you'll find",
-  "s3": "How to buy",
-  "s4": "Behind the counter",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Carrer de Josep Coroleu, 128 · Vilanova i la Geltrú",
-  "title": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova",
-  "subtitle": "Quebracho 4 Carnes al corte argentino és carnisseria a Carrer de Josep Coroleu, 128, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
-  "ctaPrimary": "Call the shop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Carnisseria a Vilanova i la Geltrú",
-  "fact2": "Atenció directa",
-  "fact3": "Telèfon de contacte",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Interior de carnisseria Quebracho 4 Carnes al corte argentino",
-  "photoCredit": "Photo"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "Meat cut to order, with advice",
-  "lead": "A butcher where the meat is cut while you wait and where you are told which cut suits each dish, without being sold what you do not need.",
-  "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-  "body2": "Els clients en destaquen el tracte i la claredat. Quebracho 4 Carnes al corte argentino treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de Josep Coroleu",
-  "fact2Label": "Servei",
-  "fact2Value": "A Vilanova i la comarca",
-  "fact3Label": "Contacte",
-  "fact3Value": "Directe",
-  "fact4Label": "Feina",
-  "fact4Value": "Amb pressupost previ"
- },
- "features": {
-  "eyebrow": "What you'll find",
-  "title": "What we do",
-  "lead": "These are the usual services. If yours is not here, ask.",
-  "items": {
-   "p1": {
-    "title": "Fresh meat",
-    "text": "Cut to order, in the cut and thickness the dish needs."
-   },
-   "p2": {
-    "title": "Cured meats",
-    "text": "House-made and local, for the table or to take away."
-   },
-   "p3": {
-    "title": "Cheeses",
-    "text": "A range, with advice on what goes with what."
-   },
-   "p4": {
-    "title": "Orders",
-    "text": "For a celebration or a large meal, with notice."
-   },
-   "p5": {
-    "title": "Cooking advice",
-    "text": "How to cook each cut and how long it takes."
-   },
-   "p6": {
-    "title": "Local produce",
-    "text": "What is made in the area and sold here."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Carnisseria · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de Josep Coroleu, 128 · Vilanova i la Geltrú",
+    "title": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova",
+    "subtitle": "Quebracho 4 Carnes al corte argentino és carnisseria a Carrer de Josep Coroleu, 128, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Carnisseria a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Interior de carnisseria Quebracho 4 Carnes al corte argentino",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "Meat cut to order, with advice",
+    "lead": "A butcher where the meat is cut while you wait and where you are told which cut suits each dish, without being sold what you do not need.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. Quebracho 4 Carnes al corte argentino treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de Josep Coroleu",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What we do",
+    "lead": "These are the usual services. If yours is not here, ask.",
+    "items": {
+      "p1": {
+        "title": "Fresh meat",
+        "text": "Cut to order, in the cut and thickness the dish needs."
+      },
+      "p2": {
+        "title": "Cured meats",
+        "text": "House-made and local, for the table or to take away."
+      },
+      "p3": {
+        "title": "Cheeses",
+        "text": "A range, with advice on what goes with what."
+      },
+      "p4": {
+        "title": "Orders",
+        "text": "For a celebration or a large meal, with notice."
+      },
+      "p5": {
+        "title": "Cooking advice",
+        "text": "How to cook each cut and how long it takes."
+      },
+      "p6": {
+        "title": "Local produce",
+        "text": "What is made in the area and sold here."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "Com funciona",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "items": {
+      "s1": {
+        "title": "Truques",
+        "text": "S'explica què necessites i per a quan."
+      },
+      "s2": {
+        "title": "Es concreta",
+        "text": "Es diu què es farà, amb quin cost i quin dia."
+      },
+      "s3": {
+        "title": "Es fa la feina",
+        "text": "Amb el temps acordat i sense sorpreses."
+      },
+      "s4": {
+        "title": "Es revisa",
+        "text": "Es comprova el resultat abans de donar-ho per acabat."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "If you are cooking for a lot of people, order a couple of days ahead.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "Excellent quality meats; if you're unsure about cuts, they'll guide you very kindly.",
+        "author": "Elizabeth Gutierrez",
+        "meta": "3 years ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "This is my favorite butcher shop in Vilanova. They have a great selection of Argentinian beef, BBQ kits, alfajores, mate gourds...",
+        "author": "Nicolás",
+        "meta": "3 years ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Excellent butcher shop 🇦🇷, we were delighted with all the meat, but the longaniza sausages made us feel like we were back in Chile 🇨🇱.",
+        "author": "Priscila Vasquez Marquez",
+        "meta": "3 months ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by the carnisseria or call",
+    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Quebracho 4 Carnes al corte argentino · Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova · Vilanova i la Geltrú",
+    "description": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Carnisseria · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How to buy",
-  "title": "Com funciona",
-  "lead": "Trucar, explicar què cal i acordar quan es fa.",
-  "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
-  "items": {
-   "s1": {
-    "title": "Truques",
-    "text": "S'explica què necessites i per a quan."
-   },
-   "s2": {
-    "title": "Es concreta",
-    "text": "Es diu què es farà, amb quin cost i quin dia."
-   },
-   "s3": {
-    "title": "Es fa la feina",
-    "text": "Amb el temps acordat i sense sorpreses."
-   },
-   "s4": {
-    "title": "Es revisa",
-    "text": "Es comprova el resultat abans de donar-ho per acabat."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Behind the counter",
-  "title": "El criteri és el servei",
-  "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-  "note": "If you are cooking for a lot of people, order a couple of days ahead.",
-  "chip1": "Atenció directa",
-  "chip2": "Pressupost clar",
-  "chip3": "Feina acabada",
-  "chip4": "Seguiment"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "Excellent quality meats; if you're unsure about cuts, they'll guide you very kindly.",
-    "author": "Elizabeth Gutierrez",
-    "meta": "3 years ago",
-    "stars": "5"
-   },
-   "r2": {
-    "text": "This is my favorite butcher shop in Vilanova. They have a great selection of Argentinian beef, BBQ kits, alfajores, mate gourds...",
-    "author": "Nicolás",
-    "meta": "3 years ago",
-    "stars": "5"
-   },
-   "r3": {
-    "text": "Excellent butcher shop 🇦🇷, we were delighted with all the meat, but the longaniza sausages made us feel like we were back in Chile 🇨🇱.",
-    "author": "Priscila Vasquez Marquez",
-    "meta": "3 months ago",
-    "stars": "5"
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Drop by the carnisseria or call",
-  "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the shop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the shop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "Quebracho 4 Carnes al corte argentino · Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova · Vilanova i la Geltrú",
-  "description": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, amb atenció directa i telèfon de contacte.",
-  "ogAlt": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Carnisseria · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
