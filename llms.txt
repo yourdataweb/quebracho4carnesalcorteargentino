@@ -1,6 +1,6 @@
 # Quebracho 4 Carnes al corte argentino
 
-> Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, amb atenció directa i telèfon de contacte.
+> Carnisseria a Carrer de Josep Coroleu, 128, , Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, amb atenció directa i telèfon de contacte.
 
 Carnisseria · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://quebracho4carnesalcorteargentino.vilanovailageltru.info/) — default
-- [Español](https://quebracho4carnesalcorteargentino.vilanovailageltru.info/es/)
-- [English](https://quebracho4carnesalcorteargentino.vilanovailageltru.info/en/)
+- [Català](https://quebracho-4-carnes-al-corte-argentino.vilanovailageltru.info/) — default
+- [Español](https://quebracho-4-carnes-al-corte-argentino.vilanovailageltru.info/es/)
+- [English](https://quebracho-4-carnes-al-corte-argentino.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://quebracho4carnesalcorteargentino.vilanovailageltru.info
-- Sitemap: https://quebracho4carnesalcorteargentino.vilanovailageltru.info/sitemap.xml
+- Home: https://quebracho-4-carnes-al-corte-argentino.vilanovailageltru.info
+- Sitemap: https://quebracho-4-carnes-al-corte-argentino.vilanovailageltru.info/sitemap.xml

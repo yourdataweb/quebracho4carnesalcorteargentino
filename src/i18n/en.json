@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Carnisseria · Vilanova i la Geltrú",
+  "brand_sub": "Butcher · Vilanova i la Geltrú",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,31 +17,31 @@
   },
   "hero": {
     "eyebrow": "Carrer de Josep Coroleu, 128 · Vilanova i la Geltrú",
-    "title": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova",
-    "subtitle": "Quebracho 4 Carnes al corte argentino és carnisseria a Carrer de Josep Coroleu, 128, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "Quebracho 4 Carnes al corte argentino, butcher in Vilanova",
+    "subtitle": "Quebracho 4 Carnes al corte argentino is a butcher at Carrer de Josep Coroleu, 128, , in Vilanova i la Geltrú. Direct service, no middlemen.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
-    "fact1": "Carnisseria a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Butcher in Vilanova i la Geltrú",
+    "fact2": "Direct service",
+    "fact3": "Contact phone",
     "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de carnisseria Quebracho 4 Carnes al corte argentino",
+    "photoAlt": "Inside Quebracho 4 Carnes al corte argentino",
     "photoCredit": "Photo"
   },
   "about": {
     "eyebrow": "The shop",
     "title": "Meat cut to order, with advice",
     "lead": "A butcher where the meat is cut while you wait and where you are told which cut suits each dish, without being sold what you do not need.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. Quebracho 4 Carnes al corte argentino treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
+    "body2": "Customers single out the service and the clarity. Quebracho 4 Carnes al corte argentino works in Vilanova i la Geltrú and across the Garraf region.",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer de Josep Coroleu",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Service",
+    "fact2Value": "In Vilanova and the region",
+    "fact3Label": "Contact",
+    "fact3Value": "Direct",
+    "fact4Label": "Work",
+    "fact4Value": "With a quote upfront",
     "illustrationAlt": "Illustration of a counter with coffee, pastries and a menu board"
   },
   "features": {
@@ -77,37 +77,37 @@
   },
   "menu": {
     "eyebrow": "How to buy",
-    "title": "Com funciona",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
-    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "title": "How it works",
+    "lead": "Call, explain what is needed and agree when it happens.",
+    "note": "If it is urgent, say so when you call: it can be prioritised.",
     "items": {
       "s1": {
-        "title": "Truques",
-        "text": "S'explica què necessites i per a quan."
+        "title": "You call",
+        "text": "You explain what you need and by when."
       },
       "s2": {
-        "title": "Es concreta",
-        "text": "Es diu què es farà, amb quin cost i quin dia."
+        "title": "It is agreed",
+        "text": "You are told what will be done, at what cost and on what day."
       },
       "s3": {
-        "title": "Es fa la feina",
-        "text": "Amb el temps acordat i sense sorpreses."
+        "title": "The work is done",
+        "text": "In the agreed time and without surprises."
       },
       "s4": {
-        "title": "Es revisa",
-        "text": "Es comprova el resultat abans de donar-ho per acabat."
+        "title": "It is checked",
+        "text": "The result is checked before it is called finished."
       }
     }
   },
   "aside": {
     "eyebrow": "Behind the counter",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "title": "Judgement is the service",
+    "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
     "note": "If you are cooking for a lot of people, order a couple of days ahead.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "chip1": "Direct service",
+    "chip2": "Clear quote",
+    "chip3": "Finished work",
+    "chip4": "Follow-up"
   },
   "reviews": {
     "eyebrow": "Reviews",
@@ -140,8 +140,8 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Drop by the carnisseria or call",
-    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+    "title": "Drop by the butcher or call",
+    "lead": "The phone is the fastest way to settle a question or book a time.",
     "addressLabel": "Address",
     "phoneNote": "Direct line to the shop.",
     "plusCodeLabel": "Plus code",
@@ -154,7 +154,7 @@
     "whatsappCta": "Message on WhatsApp"
   },
   "footer": {
-    "tagline": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú.",
+    "tagline": "Butcher at Carrer de Josep Coroleu, 128, , Vilanova i la Geltrú.",
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "legalTitle": "Information",
@@ -162,12 +162,12 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Quebracho 4 Carnes al corte argentino · Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova · Vilanova i la Geltrú",
-    "description": "Carnisseria a Carrer de Josep Coroleu, 128, Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "Quebracho 4 Carnes al corte argentino, carnisseria a Vilanova i la Geltrú"
+    "title": "Quebracho 4 Carnes al corte argentino · Quebracho 4 Carnes al corte argentino, butcher in Vilanova · Vilanova i la Geltrú",
+    "description": "Butcher at Carrer de Josep Coroleu, 128, , Vilanova i la Geltrú. Quebracho 4 Carnes al corte argentino, with direct service and a contact phone.",
+    "ogAlt": "Quebracho 4 Carnes al corte argentino, butcher in Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Carnisseria · Vilanova i la Geltrú"
+    "sub": "Butcher · Vilanova i la Geltrú"
   },
   "cookies": {
     "policy": "Cookies",
@@ -188,7 +188,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -206,6 +206,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
